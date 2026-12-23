@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/feature-graphic.png" alt="Glow Paws: Pet Logic Puzzle" width="100%">
+  <img src="assets/feature-graphic.png" alt="Glow Paws: Cat Light Puzzle" width="100%">
 </p>
 
-<h1 align="center">🔦 Glow Paws: Pet Logic Puzzle</h1>
+<h1 align="center">🔦 Glow Paws: Cat Light Puzzle</h1>
 
 <p align="center">
   <b>Turn lamps to light every lost pet. Leave one in the dark? A thief grabs it.</b><br>
@@ -33,7 +33,7 @@ Tap a lamp to turn its beam. Every pet needs exactly one beam on it, and beams c
 
 ## 🦹 Then there are the thieves
 
-About ten seconds in, a thief starts creeping toward any pet still sitting in the dark. Pets in the light are safe. Get one wrong and you see exactly which lamp left the gap, and one tap starts the level again.
+Before long, a thief starts creeping toward any pet still sitting in the dark. Pets in the light are safe. Get one wrong and you see exactly which lamp left the gap, and one tap starts the level again.
 
 ## 🌍 10 places, new twists all the way
 
@@ -51,8 +51,7 @@ Mirrors start bending the light, rocks show how many beams should hit them, lamp
 
 - 🧠 Every level has a real answer you can reason out, no guessing
 - ☕ A couple of minutes per level, made for coffee breaks
-- 📅 A daily puzzle and a seasonal Lantern Festival
-- 🐾 An album of every pet you've brought home
+- 📅 A new puzzle every day
 - 💡 Hints if you're properly stuck
 - ✈️ Plays offline
 
@@ -62,7 +61,7 @@ If you like logic puzzles, sudoku or a good brain teaser, see how far you get be
 
 ## 🇻🇳 Tiếng Việt
 
-### Soi Đèn Tìm Thú: Giải Đố
+### Soi Đèn Tìm Thú: Game Tư Duy
 
 **Xoay đèn soi sáng thú cưng đi lạc. Để sót con nào trong tối là trộm bắt mất!**
 
@@ -70,12 +69,11 @@ Sau trận bão, chó mèo lạc khắp thành phố. Bạn có vài cây đèn,
 
 Chạm vào đèn để xoay tia sáng. Con nào cũng phải có đúng một tia chiếu vào, và các tia không được đâm vào nhau. Nghe dễ, cho tới khi bạn chỉnh xong một cây đèn thì hai cây khác lại lệch.
 
-Khoảng mười giây sau khi vào màn, trộm bắt đầu mò tới con nào còn nằm trong tối. Sai thì thấy ngay cây đèn nào để hở, chạm một cái là chơi lại màn.
+Vào màn một lúc là trộm bắt đầu mò tới con nào còn nằm trong tối. Sai thì thấy ngay cây đèn nào để hở, chạm một cái là chơi lại màn.
 
 - 🧠 Màn nào cũng có lời giải suy luận ra được, không phải đoán
 - 🌍 200 màn qua 10 vùng: gương bẻ tia, đá có số, đèn chiếu hai ngả, trộm đi xe đạp, xe máy, ô tô
-- 📅 Câu đố mỗi ngày và Lễ hội Đèn lồng theo mùa
-- 🐾 Album lưu mọi con thú cưng bạn đã đưa về nhà
+- 📅 Câu đố mới mỗi ngày
 - ✈️ Chơi không cần mạng
 
 👉 [Tải trên Google Play](https://play.google.com/store/apps/details?id=com.classbk.glowpaws) · [Chính sách quyền riêng tư](https://luckybk93.github.io/glow-paws-privacy/#vi)
